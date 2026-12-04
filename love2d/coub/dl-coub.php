@@ -203,6 +203,6 @@ print("$link $id $title\n");
 if (!file_exists("$dir/coub.ogv")) {
 	exec("ffmpeg -y -loglevel warning -hide_banner -stats -i coub.mp4 -c:v libtheora -q:v 6 -an $dir/coub.ogv");
 }
-exec("cd $dir ; 7z a -tzip ../coub-$dir.lovegame . ; cd ..");
+exec("cd $dir && 7z a -tzip ../coub-$dir.lovegame . && cd ..");
 unlink("coub.mp4");
 unlink("coub.html");
