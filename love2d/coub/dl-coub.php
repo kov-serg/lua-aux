@@ -25,6 +25,8 @@ function download($url) {
 		curl_setopt($ch, CURLOPT_PROXY, $proxy); // Set the proxy address
 		curl_setopt($ch, CURLOPT_PROXYTYPE,CURLPROXY_SOCKS5); // Specify SOCKS5 type
 	}
+	// curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+    // curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);
 	curl_setopt($ch, CURLOPT_TIMEOUT, 10); 
 	curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 5); 
 	// curl_setopt($ch, CURLOPT_VERBOSE, true);
